@@ -9,9 +9,9 @@ export default function Footer() {
           <div>
             <div className="flex items-center mb-4">
               <img
-                src="/logo-white-bg.png"
-                alt="V²S Logo"
-                className="h-12 w-auto object-contain bg-white rounded p-2"
+                src="/logo-full-light.svg"
+                alt="Vaishvik Vertex"
+                className="h-14 w-auto object-contain"
               />
             </div>
             <p className="text-gray-400 mb-4">
@@ -66,7 +66,7 @@ export default function Footer() {
         
         <div className="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-gray-400 text-sm">
-            © 2024 V²S PVT.LTD. All rights reserved.
+            © {new Date().getFullYear()} Vaishvik Vertex Solutions Private Limited. All rights reserved.
           </p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <a href="#" className="text-gray-400 hover:text-white text-sm transition-colors">Privacy Policy</a>

@@ -38,9 +38,9 @@ export default function Navbar() {
             <Link href="/" className="flex items-center">
               <div className="flex-shrink-0">
                 <img
-                  src="/logo-bg.png"
-                  alt="V²S Logo"
-                  className="h-20 w-auto object-contain"
+                  src="/logo-full.svg"
+                  alt="Vaishvik Vertex"
+                  className="h-14 w-auto object-contain"
                 />
               </div>
             </Link>
